@@ -11,4 +11,9 @@
 ### 4. Interaction
 #### 4.1 Like
 #### 4.2 Dislike
+### 5. Matching
+### 6. Chatting
+### 7. Message
+### 8. Coin
+### 9. Payment 
 
