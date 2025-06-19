@@ -8,7 +8,13 @@
 
 ## 1.2 서비스별 요구사항
 ### 1. User
+- User는 기본정보를 입력 후 회원가입을 한다.
+- Email 중복체크를 해야한다.
+
 ### 2. Card(Profile)
+- Card는 즉 해당 Application에서 Profile을 의미한다.
+- 회원가입이 완료된 User에 한해서 1장의 카드만을 가질 수 있다.
+- 닉네임 중복체크를 해야한다.
 ### 3. Filter
 ### 4. Interaction
 #### 4.1 Like
